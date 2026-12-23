@@ -89,4 +89,3 @@ The project includes evaluation using:
 
 ---
 
-*Academic project for learning and research purposes. Not intended to replace professional medical diagnosis.*
