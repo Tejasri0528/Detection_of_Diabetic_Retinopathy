@@ -1,58 +1,40 @@
 # Diabetic Retinopathy Severity Classification
 
-### Deep Learning-Based Retinal Image Classification
+A deep learning-based project that explores the classification of Diabetic Retinopathy severity using retinal fundus images.
 
-## Project Overview
+## About the Project
 
-Diabetic Retinopathy (DR) is an eye disease caused by diabetes that affects the blood vessels in the retina. Early detection and accurate classification can help identify the severity of the disease and support timely medical attention.
+Diabetic Retinopathy is a diabetes-related eye disease that can cause vision impairment. Early detection is important to help prevent serious complications.
 
-This project explores deep learning-based techniques to classify Diabetic Retinopathy severity using retinal fundus images. Multiple pre-trained Convolutional Neural Network (CNN) architectures are explored, along with a hybrid feature extraction approach.
-
-## Problem Statement
-
-Manual examination of retinal fundus images requires specialized medical expertise and can be time-consuming. This project explores automated image classification techniques to identify different stages of Diabetic Retinopathy using deep learning.
-
-## Objectives
-
-- Develop a deep learning-based retinal image classification approach.
-- Explore multiple pre-trained CNN architectures.
-- Extract meaningful features from retinal fundus images.
-- Experiment with hybrid feature extraction techniques.
-- Classify images into five Diabetic Retinopathy severity levels.
-- Evaluate model performance using classification metrics.
+This project explores deep learning techniques to classify retinal fundus images into five stages of Diabetic Retinopathy.
 
 ## Dataset
 
-**Dataset:** APTOS 2019 Blindness Detection
+**APTOS 2019 Blindness Detection Dataset**
 
-The project uses retinal fundus images from the APTOS 2019 dataset.
+Five severity classes:
 
-The classification task contains five severity levels:
-
-| Class | Severity Level |
+| Label | Severity |
 |---|---|
-| 0 | No Diabetic Retinopathy |
+| 0 | No DR |
 | 1 | Mild |
 | 2 | Moderate |
 | 3 | Severe |
-| 4 | Proliferative Diabetic Retinopathy |
+| 4 | Proliferative DR |
 
-Dataset source: [APTOS 2019 Blindness Detection – Kaggle](https://www.kaggle.com/competitions/aptos2019-blindness-detection)
+[Dataset – Kaggle](https://www.kaggle.com/competitions/aptos2019-blindness-detection)
 
 ## Technologies Used
 
-- **Programming Language:** Python
-- **Deep Learning:** TensorFlow, Keras
-- **Image Processing:** OpenCV, Pillow
-- **Data Processing:** NumPy, Pandas
-- **Machine Learning:** Scikit-learn
-- **Visualization:** Matplotlib, Seaborn
-- **Environment:** Google Colab
-- **Storage:** Google Drive
+- Python
+- TensorFlow and Keras
+- NumPy and Pandas
+- OpenCV and Pillow
+- Scikit-learn
+- Matplotlib and Seaborn
+- Google Colab
 
-## Models and Approaches
-
-The project explores several pre-trained CNN architectures for feature extraction and image classification:
+## Models Explored
 
 - VGG19
 - ResNet50
@@ -62,84 +44,49 @@ The project explores several pre-trained CNN architectures for feature extractio
 - NASNetLarge
 - EfficientNetV2S
 
-### Hybrid Feature Extraction
-
-A hybrid approach is explored by extracting image features using Xception and InceptionResNetV2.
-
-The extracted features are combined using feature concatenation and passed to a dense neural network classifier for five-class classification.
-
-### Model Optimization
-
-The experiments also explore techniques to improve training:
-
-- Batch Normalization
-- Dropout
-- Adam Optimizer
-- Early Stopping
-- Reduce Learning Rate on Plateau
-- Model Checkpointing
+**Hybrid Approach:** Feature extraction using Xception and InceptionResNetV2, followed by feature concatenation and dense neural network classification.
 
 ## Project Workflow
 
-1. Load the retinal fundus image dataset.
-2. Preprocess images and resize them to 224 × 224 pixels.
-3. Prepare image labels for five severity classes.
-4. Load pre-trained CNN architectures.
-5. Extract deep features from retinal images.
-6. Experiment with individual and hybrid model architectures.
-7. Train the classification model.
-8. Evaluate model performance using classification metrics.
+1. Load and preprocess retinal fundus images.
+2. Resize images to 224 × 224 pixels.
+3. Extract features using pre-trained CNN models.
+4. Experiment with individual and hybrid architectures.
+5. Train the classification models.
+6. Evaluate model performance.
 
-## Evaluation Metrics
+## Evaluation
 
-The project uses classification evaluation techniques, including:
+The project includes evaluation using:
 
 - Accuracy
-- Confusion Matrix
-- Classification Report
 - Precision
 - Recall
 - F1-Score
+- Confusion Matrix
+- Classification Report
 
-Actual performance values should be added after verifying the final model evaluation results.
+## How to Run
 
-## Project Structure
+1. Download the APTOS 2019 dataset from Kaggle.
+2. Upload the dataset to Google Drive.
+3. Open the Python project in Google Colab.
+4. Update the dataset paths.
+5. Run the code to perform preprocessing, feature extraction, training and evaluation.
 
-```text
-Detection_of_Diabetic_Retinopathy/
-│
-├── idp_project.py
-│
-└── README.md
-```
+## Future Improvements
 
-## How to Run the Project
-
-This project was developed using Google Colab.
-
-1. Download or clone this repository.
-2. Download the APTOS 2019 dataset from Kaggle.
-3. Upload the dataset to your Google Drive.
-4. Open `idp_project.py` in Google Colab or transfer the notebook code into a Colab notebook.
-5. Update the dataset paths in the code according to your Google Drive folder structure.
-6. Run the code cells to execute the preprocessing, feature extraction, model training and evaluation experiments.
-
-**Note:** The current Python script contains Google Colab-specific code and Google Drive paths. Dataset paths and environment-specific commands may need adjustment before running it in another environment.
-
-## Future Enhancements
-
-- Improve classification performance through further model optimization.
-- Experiment with additional deep learning architectures.
-- Develop a user-friendly web application for image-based prediction.
-- Explore explainable AI techniques to understand model predictions.
-- Evaluate the model on additional retinal image datasets.
+- Improve model performance through further optimization.
+- Develop a web application for retinal image classification.
+- Explore explainable AI for model interpretation.
 
 ## Author
 
 **Gaddam Teja Sri**
 
-- GitHub: [Tejasri0528](https://github.com/Tejasri0528)
-- LinkedIn: [Gaddam Teja Sri](https://www.linkedin.com/in/teja-sri-gaddam-20a03b273/)
+- [GitHub](https://github.com/Tejasri0528)
+- [LinkedIn](https://www.linkedin.com/in/teja-sri-gaddam-20a03b273/)
 
 ---
 
+*Academic project for learning and research purposes. Not intended to replace professional medical diagnosis.*
