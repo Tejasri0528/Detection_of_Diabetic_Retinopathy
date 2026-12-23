@@ -143,4 +143,3 @@ This project was developed using Google Colab.
 
 ---
 
-*This project is developed for academic and learning purposes. It is not intended to replace professional medical diagnosis.*
